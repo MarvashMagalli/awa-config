@@ -1,12 +1,4 @@
 {
-    "broforce-community-event": {
-        "code": "red",
-        "event_start_delay_hours": 24
-    },
-    "infinity-nikki-community-event-1": {
-        "code": "yellow",
-        "event_start_delay_hours": 0
-    },
     "hotline-miami-community-event": {
         "code": "green",
         "event_start_delay_hours": 0
